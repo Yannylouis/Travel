@@ -291,3 +291,90 @@ footer {
         height: 300px;
     }
 }
+
+/* Gallery layout */
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Destination cards */
+.card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* Destination images */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Category labels */
+.category {
+    color: #547c70;
+    font-weight: bold;
+}
+
+/* Filter buttons */
+.filter-buttons {
+    text-align: center;
+    margin: 20px;
+}
+
+.filter-buttons button,
+.card button {
+    background-color: #547c70;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.filter-buttons button:hover,
+.card button:hover {
+    background-color: #36594e;
+}
+
+/* Additional details */
+.details {
+    display: none;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #f0f5f2;
+    border-radius: 8px;
+}
+
+.featured-tag {
+    background-color: #f4d98b;
+    color: #5c4613;
+    font-weight: bold;
+    padding: 8px;
+    border-radius: 8px;
+    text-align: center;
+}
+.search-container{
+    text-align: center;
+    margin: 20px;
+}
+#search-input{
+    padding: 10px;
+    width: 250px;
+    border-radius: 8px;
+    border: 1px solid gray;
+}
+.destination-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+    padding: 20px;
+}

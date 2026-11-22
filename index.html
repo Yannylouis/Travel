@@ -22,61 +22,30 @@
 
         <main>
          <h2>All the best vacation spots, you could ever imagine! </h2>
-        <section class="destination-grid">
-            <div class="card" id="Bali">
-                <img src="images/bali.jpg" alt="Bali Destination Photo">
-                <h3>Bali, Indonesia </h3>
-                <p>Bali is a popular Indonesian island known for its rich Hindu culture, 
-                    volcanic mountains, green rice terraces, and tropical beaches.</p>
-                <h4>Things To Do: </h4>
-                <ul>
-                    <li>Tirta Empul <img src="images/Tirta Empul Hindi.jpg" alt="Tirta Empul"> </li>
-                    <li>Nusa Penida <img src="images/Nusa Penida.jpg" alt="Nusa Penida"> </li>
-                    <li>Seminyak & Canggu <img src="images/Seminyak & Canggu.jpg" alt="Seminyak & Canggu"> </li>
-                    <li>Ubud Monkey Forest<img src="images/Ubud Monkey Forest.jpg" alt="Ubud Monkey Forest"> </li>
-                </ul>
-                 <a href="booking.html" class="book-button"> Book Now </a>
-            </div>
-            <div class="card" id="Greece">
-                <img src="images/Greece.jpg" alt="Greece Photo">
-                <h3>Greece And Its Wonders </h3>
-                <p>Greece is a historic Mediterranean destination known for ancient ruins, 
-                    crystal-clear blue waters, and thousands of islands.</p>
-                <h4>Things To Do: </h4>
-                <ul>
-                    <li>The Acropolis  <img src="images/The Acropolis.jpg" alt="The Acropolis"></li>
-                    <li>The Meteora <img src="images/Meteora.jpg" alt="The Meteora"> </li>
-                    <li>Santorini<img src="images/Santorini.jpg" alt="The Santorini"></li>
-                    <li>Taverna Dining<img src="images/Taverna Dining.jpg" alt="Taverna Dining"> </li>
-                    </ul>
-                    <a href="booking.html" class="book-button"> Book Now </a>
-            </div>
-             <div class="card" id="Barcelona">
-                <img src="images/Barcelona.jpg" alt="Barcelona Picture">
-                <h2>Welcome To Barcelona </h2>
-                <p>Barcelona is a vibrant Mediterranean city on the northeastern coast of Spain and the capital of Catalonia,
-                     famous for Antoni Gaudí's whimsical architecture, medieval history, and lively food culture.</p>
-                <h4>Things To Do: </h4>
-                <ul>
-                    <li>Montserrat Mountain and Monastery
-                         <img src="images/Montserrat Mountain and Monastery.jpg" alt="Montserrat Mountain and Monastery">
-                        </li>
-                     <li>Sagrada Familia
-                      <img src="images/Sagrada Familia.jpg" alt="Sagrada Familia">
-                      </li>
-                    <li>Park Güell <img src="images/Park Güell.jpg" alt="Park Güell"> </li>
-                    <li>El Nacional Barcelona Restaurant 
-                        <img src="images/El Nacional Barcelona.jpg" alt="El Nacional Barcelona Restaurant">
-                    </li>
-                </ul>
-                 <a href="booking.html" class="book-button"> Book Now </a>
-             </div>
-        </section>
+
+    <div class="filter-buttons">
+        <button onclick="filterDestinations('All')">All</button>
+        <button onclick="filterDestinations('Asia')">Asia</button>
+        <button onclick="filterDestinations('Europe')">Europe</button>
+        <button onclick="filterDestinations('Africa')">Africa</button>
+    </div>
+    <div class="search-container">
+    <input type="text" id="search-input" placeholder="Search destinations...">
+    <button onclick="searchDestinations()">Search</button>
+</div>
+
+<h2>My Favorites ⭐</h2>
+<section id="favorites-grid" class="destination-grid"></section>
+
+<section id="destination-grid" class="destination-grid"></section>
 
     </main>
+    <script src="script.js"></script>
+
     <footer>
         <p>&copy;2026 Travel Destination</p>
     </footer>
+
 </body>
 
 </html>
